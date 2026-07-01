@@ -12,7 +12,6 @@ apple/build-*/
 apple/*.xcframework
 
 .claude
-.vscode
 .DS_Store
 
 __pycache__/
@@ -30,3 +29,5 @@ site/
 site_docs/
 
 python/cactus/code/
+config.bat
+node_modules
